@@ -209,3 +209,21 @@
 .dark-cta-box h2 { font-size: clamp(24px, 3.4vw, 34px); }
 #partner-form .b2b-info-side { background: #e8f0fe; }
 #partner-form .b2b-contact-info-item { color: #334155; }
+
+/* ---------- Corrections v4 : logo officiel, en-tête aéré, alignements ---------- */
+.header .logo img { height: 54px; width: auto; }
+.ft .logo img { height: 62px; width: auto; }
+.logo__text { display: none; }
+.header { padding-block: 10px; }
+.header .header__inner { width: min(1240px, calc(100% - 64px)); gap: 28px; }
+@media (max-width: 768px) { .header .header__inner { width: calc(100% - 32px); } .header .logo img { height: 46px; } }
+.hv-w--r img { object-position: center 66%; }
+.ft .footer__legal { align-items: center; gap: 4px 22px; }
+.ft .footer__legal > a, .ft .footer__legal > .footer__credit { display: inline-flex; align-items: center; margin: 0; padding: 4px 0; font-size: 13.5px; line-height: 1.4; }
+.ft .footer__credit a { display: inline; padding: 0; font-size: inherit; line-height: inherit; color: #4b5563; }
+.ft .footer__legal a:hover, .ft .footer__credit a:hover { color: var(--gdg-blue); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Alignements v4 */
+.ft .footer__credit { gap: .35em; }
+.hv .pw-why h2, .hv .pw-levels h2, .hv .pw-join h2, .hv .pw-why-lead, .hv .pw-join-lead, .hv .apropos-team-section h2, .hv .apropos-team-section p { text-align: left; margin-inline: 0; }
+.hv .apropos-team-section h2 { font-size: clamp(26px, 4.2vw, 38px); }

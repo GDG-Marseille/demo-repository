@@ -15,15 +15,17 @@
     <meta property="og:url" content="https://www.gdgmarseille.fr/evenements" />
     <meta property="og:image" content="https://www.gdgmarseille.fr/images/devfest-workshop.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"GDG Marseille x Epitech Summit : IA & Android","startDate":"2027-02-02","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Epitech Marseille","address":{"@type":"PostalAddress","addressLocality":"Marseille","addressCountry":"FR"}},"description":"Le 2 février, GDG Marseille s'associe à l'Epitech Summit pour une journée technique au cœur de l'écosystème marseillais : un workshop IA avec Tamas Piros et un talk sur la voix sur Android avec Elaine Dias Batista.","image":["https://www.gdgmarseille.fr/images/evenement-epitech-summit.png"],"organizer":{"@id":"https://www.gdgmarseille.fr/#organisation"},"performer":[{"@type":"Person","name":"Tamas Piros"},{"@type":"Person","name":"Elaine Dias Batista"}],"offers":{"@type":"Offer","url":"https://www.meetup.com/google-developer-group-marseille/events/315789695/","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"GDG Marseille x Epitech Summit : IA & Android","startDate":"2027-02-02","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Epitech Marseille","address":{"@type":"PostalAddress","addressLocality":"Marseille","addressCountry":"FR"}},"description":"Le 2 février, GDG Marseille s'associe à l'Epitech Summit pour une journée technique au cœur de l'écosystème marseillais : un workshop IA avec Tamas Piros et un talk sur la voix sur Android avec Elaine Dias Batista.","image":["https://www.gdgmarseille.fr/images/devfest/df-2.jpg"],"organizer":{"@id":"https://www.gdgmarseille.fr/#organisation"},"performer":[{"@type":"Person","name":"Tamas Piros"},{"@type":"Person","name":"Elaine Dias Batista"}],"offers":{"@type":"Offer","url":"https://www.meetup.com/google-developer-group-marseille/events/315789695/","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock"}}</script>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home-v2.css" />
     
     <link rel="stylesheet" href="css/ui-kit.css" />
     <link rel="stylesheet" href="css/blocks.css" />
     <link rel="stylesheet" href="css/motion.css" />
     <link rel="stylesheet" href="css/refresh.css" />
+    <link rel="stylesheet" href="css/pages-v4.css" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 </head>
 <body class="events-page-body">
@@ -31,58 +33,52 @@
     <!-- ===== HEADER DINÁMICO ===== -->
     <div id="header-container"></div>
 
-    <main class="events-main-content">
+    <main class="hv events-main-content">
 
-        <!-- ===== HERO SECTION (Imagen 1) ===== -->
-        <section class="events-hero hero-photo" style="background-image: url('images/devfest-public.jpg');">
-            <div class="container">
-                <span class="hero-photo__tag">Meetups, workshops et talks</span>
-                <h1 class="events-hero-title">L'excellence tech en <span class="accent">Méditerranée</span></h1>
-                <p class="events-hero-subtitle">
-                    Rejoignez la plus grande communauté de développeurs de Marseille pour<br>
-                    apprendre, partager et innover ensemble autour des technologies Google et<br>
-                    bien plus.
-                </p>
-
-                <!-- Search & Filter Bar -->
-                <form class="events-search-wrapper" id="events-search-form" role="search" aria-label="Rechercher des événements">
-                    <div class="search-input-group">
-                        <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                        <input type="search" id="event-search-input" aria-label="Rechercher un événement" placeholder="Rechercher un événement..." />
+        <section class="hv-hero">
+            <span class="hv-shape hv-shape--r" aria-hidden="true"></span>
+            <span class="hv-shape hv-shape--g" aria-hidden="true"></span>
+            <span class="hv-shape hv-shape--y" aria-hidden="true"></span>
+            <div class="hv-wrap">
+                <div>
+                    <span class="hv-pill"><i></i> Meetups, workshops et talks</span>
+                    <h1>L'excellence tech en <em>Méditerranée</em></h1>
+                    <p class="hv-lead">Rejoins la plus grande communauté de développeurs de Marseille pour apprendre, partager et innover ensemble autour des technologies Google et bien plus.</p>
+                    <form class="events-search-wrapper" id="events-search-form" role="search" aria-label="Rechercher des événements">
+                        <div class="search-input-group">
+                            <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <input type="search" id="event-search-input" aria-label="Rechercher un événement" placeholder="Rechercher un événement..." />
+                        </div>
+                        <button type="submit" class="btn-filtrer" id="btn-filtrer">Rechercher</button>
+                    </form>
+                    <div class="events-search-feedback">
+                        <p id="events-search-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                        <button type="button" id="events-reset" hidden>Effacer la recherche</button>
                     </div>
-                    <button type="submit" class="btn-filtrer" id="btn-filtrer">Rechercher</button>
-                </form>
-                <div class="events-search-feedback">
-                    <p id="events-search-status" role="status" aria-live="polite" aria-atomic="true"></p>
-                    <button type="button" id="events-reset" hidden>Effacer la recherche</button>
+                </div>
+                <div class="hv-photo">
+                    <div class="hv-photocard"><img src="images/devfest/df-4.jpg" fetchpriority="high" decoding="async" alt="Un participant concentré sur son ordinateur pendant un atelier du DevFest Marseille 2026" width="733" height="1100"></div>
+                    <div class="hv-brace" aria-hidden="true">{ }</div>
                 </div>
             </div>
         </section>
 
-        <!-- ===== STATS SECTION (Imagen 1) ===== -->
-        <section class="events-stats-section">
-            <div class="container">
-                <div class="stats-divider-box">
-                    <div class="stat-item">
-                        <span class="stat-number num-blue">150+</span>
-                        <span class="stat-label">MEMBRES</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number num-green">6+</span>
-                        <span class="stat-label">ÉVÉNEMENTS / AN</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number num-yellow">10</span>
-                        <span class="stat-label">SPEAKERS</span>
-                    </div>
+        <section class="hv-numbers" aria-label="La communauté en chiffres">
+            <div class="hv-wrap">
+                <p class="hv-numbers__kicker">La communauté en chiffres</p>
+                <div class="hv-stats">
+                    <div class="hv-stat hv-stat--b"><b>200+</b><span>membres</span><small>qui apprennent et partagent</small></div>
+                    <div class="hv-stat hv-stat--r"><b>4</b><span>événements par an</span><small>de vrais rendez-vous</small></div>
+                    <div class="hv-stat hv-stat--y"><b>300+</b><span>participants par an</span><small>sur nos événements</small></div>
+                    <div class="hv-stat hv-stat--g"><b>10+</b><span>technologies</span><small>IA, Cloud, Android, Web…</small></div>
                 </div>
             </div>
         </section>
 
-        <!-- ===== FEATURED EVENT (Imagen 1) ===== -->
-        <section class="featured-event-section">
-            <div class="container">
-                <div class="featured-banner" data-tags="ia mobile" style="background-image: url('images/evenement-epitech-summit.png'); background-size: cover; background-position: center;">
+        <!-- À la une -->
+        <section class="featured-event-section hv-s">
+            <div class="hv-wrap">
+                <div class="featured-banner" data-tags="ia mobile" style="background-image: url('images/devfest/df-2.jpg');">
                     <div class="featured-overlay"></div>
                     <div class="featured-content">
                         <div class="featured-top-meta">
@@ -92,7 +88,7 @@
                         <h2 class="featured-title">GDG Marseille x Epitech Summit : IA &amp; Android</h2>
                         <p class="featured-desc">Le 2 février, GDG Marseille s'associe à l'Epitech Summit pour une journée technique au cœur de l'écosystème marseillais. Au programme : un workshop IA avec Tamas Piros et un talk sur la voix sur Android avec Elaine Dias Batista.</p>
                         <div class="featured-actions">
-                           <a href="https://www.meetup.com/google-developer-group-marseille/events/315789695/" class="btn-pill-blue" target="_blank" rel="noopener noreferrer">S'inscrire →</a>
+                            <a href="https://www.meetup.com/google-developer-group-marseille/events/315789695/" class="btn-light" target="_blank" rel="noopener noreferrer">S'inscrire</a>
                             <a href="https://gdg.community.dev/events/details/google-gdg-marseille-presents-gdg-marseille-x-epitech-summit-ia-cloud-amp-cyber/" class="btn-pill-outline">Voir le programme</a>
                         </div>
                     </div>
@@ -100,19 +96,17 @@
             </div>
         </section>
 
-        <!-- ===== PROCHAINS ÉVÉNEMENTS (Imagen 2) ===== -->
-        <section class="upcoming-events-section">
-            <div class="container">
-                <div class="section-header-flex">
+        <!-- Tous les événements (alimenté par le calendrier Meetup) -->
+        <section class="upcoming-events-section hv-s hv-s--soft">
+            <div class="hv-wrap">
+                <div class="hv-head">
                     <div>
-                        <h2 class="section-title-bold">Prochains événements</h2>
-                        <p class="section-subtitle-gray">Ne manquez pas nos prochains meetups et ateliers.</p>
+                        <h2 class="section-title-bold hv-t">Tous les événements</h2>
+                        <p class="section-subtitle-gray hv-sub" style="margin-bottom:0">Nos prochaines rencontres et nos événements passés.</p>
                     </div>
-                    <a href="#" class="link-voir-tout" id="link-voir-tout">Voir tout <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                    <a href="#" class="hv-link" id="link-voir-tout">Voir tout →</a>
                 </div>
-
                 <div class="upcoming-grid-2">
-                    <!-- DevFest 2026 (passé) -->
                     <article class="ev-card-modern" data-tags="cloud web mobile ia devfest">
                         <img src="images/devfest-workshop.jpg" alt="Participants en atelier lors du DevFest Marseille 2026 à Epitech Marseille" class="ev-card-img" loading="lazy" width="1600" height="1066">
                         <div class="ev-card-body">
@@ -123,30 +117,21 @@
                             <h3 class="ev-title">DevFest Marseille 2026</h3>
                             <p class="ev-desc">Le tout premier DevFest débarque à Marseille ! Oubliez les conférences passives : une journée inédite pour apprendre, coder et propulser la tech phocéenne ensemble.</p>
                             <div class="ev-footer-row">
-                                <a class="btn-card-blue" href="https://www.meetup.com/fr-fr/google-developer-group-marseille/events/315789568/" target="_blank" rel="noopener noreferrer">Voir l'événement</a>
+                                <a class="btn-secondary" href="https://www.meetup.com/fr-fr/google-developer-group-marseille/events/315789568/" target="_blank" rel="noopener noreferrer">Voir l'événement</a>
                             </div>
                         </div>
                     </article>
-
-                    <!-- Tarjeta Derecha (Pasado, sin imagen) -->
                     <article class="ev-card-modern no-img-card" data-tags="ia web mobile">
-                        <div class="ev-card-body full-height-body">
+                        <div class="ev-card-body">
                             <span class="badge-past">Événement passé</span>
-                            
-                            <h3 class="ev-title large-title-mt">Projet au délai impossible : comment l'IA nous a permis de livrer</h3>
-                            <p class="ev-desc flex-grow-text">
-                                Deadline avancée, projet sous tension... et pourtant livré.<br>
-                                Découvrez comment l'IA a permis de tenir un délai "impossible"<br>
-                                sur une refonte e-commerce Web & Mobile. Un retour<br>
-                                d'expérience technique, sans filtre, avec démo live.
-                            </p>
-                            
+                            <h3 class="ev-title">Projet au délai impossible : comment l'IA nous a permis de livrer</h3>
+                            <p class="ev-desc">Deadline avancée, projet sous tension... et pourtant livré. Découvrez comment l'IA a permis de tenir un délai « impossible » sur une refonte e-commerce Web &amp; Mobile. Un retour d'expérience technique, sans filtre, avec démo live.</p>
                             <div class="ev-footer-col">
                                 <div class="ev-date-icon">
                                     <svg viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                                    <span>9 Juin 2026</span>
+                                    <span>9 juin 2026</span>
                                 </div>
-                                <a class="btn-card-outline-blue" href="https://gdg.community.dev/events/details/google-gdg-marseille-presents-projet-au-delai-impossible-comment-lia-nous-a-permis-de-livrer/">Voir le programme</a>
+                                <a class="btn-secondary" href="https://gdg.community.dev/events/details/google-gdg-marseille-presents-projet-au-delai-impossible-comment-lia-nous-a-permis-de-livrer/">Voir le programme</a>
                             </div>
                         </div>
                     </article>
@@ -154,92 +139,49 @@
             </div>
         </section>
 
-        <!-- ===== CALL TO ACTION INTERVENANT (Imagen 2) ===== -->
-        <section class="blk" id="agenda-2027">
-            <div class="blk-wrap">
-                <h2>Ce qui nous attend en 2027</h2>
-                <p class="blk-sub">Les rendez-vous déjà calés dans l'agenda.</p>
-                <div class="blk-line">
-                    <div><b>Février</b><h3>Epitech Summit</h3><p>Workshop IA et talk sur la voix sur Android.</p></div>
-                    <div><b>Mars</b><h3>Women Techmakers</h3><p>Un événement pour toucher un public plus large. Date et lieu à confirmer.</p></div>
-                    <div><b>Novembre</b><h3>DevFest Marseille</h3><p>Le rendez-vous annuel de la communauté.</p></div>
+        <!-- Agenda 2027 -->
+        <section class="hv-s" id="agenda-2027">
+            <div class="hv-wrap">
+                <div class="pg-sec-head">
+                    <h2 class="hv-t">Ce qui nous attend en 2027</h2>
+                    <p class="hv-sub">Les rendez-vous déjà calés dans l'agenda.</p>
+                </div>
+                <div class="pg-tiles pg-tiles--3">
+                    <div class="pg-tile pg-tile--b"><span class="pg-k">Février</span><h3>Epitech Summit</h3><p>Workshop IA et talk sur la voix sur Android.</p></div>
+                    <div class="pg-tile pg-tile--r"><span class="pg-k">Mars</span><h3>Women Techmakers</h3><p>Un événement pour toucher un public plus large. Date et lieu à confirmer.</p></div>
+                    <div class="pg-tile pg-tile--g"><span class="pg-k">Novembre</span><h3>DevFest Marseille</h3><p>Le rendez-vous annuel de la communauté.</p></div>
                 </div>
             </div>
         </section>
 
-        <section class="speaker-cta-section">
-            <div class="container">
-                <div class="speaker-banner">
-                    <div class="speaker-text-side">
-                        <h3>Deviens intervenant</h3>
-                        <p>
-                            Tu as une expertise à partager ? Un retour d'expérience sur une<br>
-                            techno ? La scène du GDG Marseille t'attend. Nous accompagnons<br>
-                            les nouveaux speakers !
-                        </p>
-                        <a href="contact?motif=talk#formContact" class="btn-white-blue-text">Soumettre un Talk</a>
+        <!-- Deviens intervenant -->
+        <section class="hv-s hv-s--soft">
+            <div class="hv-wrap">
+                <div class="pg-panel pg-panel--flip">
+                    <div>
+                        <h2>Deviens intervenant</h2>
+                        <p>Tu as une expertise à partager ? Un retour d'expérience sur une techno ? La scène du GDG Marseille t'attend. Nous accompagnons les nouveaux speakers !</p>
+                        <div class="pg-actions"><a class="btn-primary" href="contact?motif=talk#formContact">Proposer un talk</a></div>
                     </div>
-                    <div class="speaker-icon-side">
-                        <div class="megaphone-box">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                        </div>
-                    </div>
+                    <figure><img src="images/devfest/df-13.jpg" alt="Un intervenant présente devant le public du DevFest" loading="lazy" width="1100" height="733"></figure>
                 </div>
             </div>
         </section>
 
-        <!-- V2 : Archives & Ressources, section conservée pour une activation ultérieure.
-        <section class="archives-section">
-            <div class="container">
-                <div class="section-header-basic">
-                    <h2 class="section-title-bold">Archives & Ressources</h2>
-                    <p class="section-subtitle-gray">Retrouvez les slides de nos précédents événements.</p>
-                </div>
-
-                <div class="archives-grid-3">
-                    <div class="archive-card" data-tags="mobile flutter">
-                        <div class="arch-meta">
-                            <span class="arch-badge badge-replay">REPLAY</span>
-                            <span class="arch-date">Avril 2024</span>
-                        </div>
-                        <h4 class="arch-title">Flutter 3.22: Quoi de neuf pour le mobile ?</h4>
-                        <div class="arch-footer">
-                            <span class="arch-link active-link" title="Ressource non disponible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg> Video — à venir</span>
-                            <span class="arch-link mute-link" title="Ressource non disponible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg> Slides — à venir</span>
-                        </div>
+        <section class="hv-end-wrap">
+            <div class="hv-wrap">
+                <div class="hv-end">
+                    <div>
+                        <h2>Envie de passer nous voir ?</h2>
+                        <p>Rejoins la communauté pour ne rien manquer de nos prochains événements, ou écris-nous si tu as une idée ou une question.</p>
                     </div>
-
-                    <div class="archive-card" data-tags="ia web gemini api">
-                        <div class="arch-meta">
-                            <span class="arch-badge badge-slides">SLIDES</span>
-                            <span class="arch-date">Mars 2024</span>
-                        </div>
-                        <h4 class="arch-title">Introduction à Gemini API pour les devs JS</h4>
-                        <div class="arch-footer">
-                            <span class="arch-link disabled-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg> No video</span>
-                            <span class="arch-link mute-link" title="Ressource non disponible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg> Slides — à venir</span>
-                        </div>
+                    <div class="hv-end__actions">
+                        <a class="btn-primary" href="https://gdg.community.dev/gdg-marseille/" target="_blank" rel="noopener noreferrer">Rejoindre le GDG Marseille</a>
+                        <a class="link-soft" href="contact">Nous écrire →</a>
                     </div>
-
-                    <div class="archive-card" data-tags="web performance core web vitals">
-                        <div class="arch-meta">
-                            <span class="arch-badge badge-pack">FULL PACK</span>
-                            <span class="arch-date">Février 2024</span>
-                        </div>
-                        <h4 class="arch-title">Web Performance: Core Web Vitals en 2024</h4>
-                        <div class="arch-footer">
-                            <span class="arch-link active-link" title="Ressource non disponible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg> Video — à venir</span>
-                            <span class="arch-link mute-link" title="Ressource non disponible"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg> Slides — à venir</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="archives-load-more">
-                    <button class="btn-load-more">Charger plus d'archives</button>
                 </div>
             </div>
         </section>
-        -->
 
     </main>
 
