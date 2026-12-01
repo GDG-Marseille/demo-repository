@@ -2,6 +2,21 @@
   "_aide": "Pour ajouter un soutien : copier un bloc dans « soutiens », renseigner nom, url, logo (fichier dans /images/partenaires/), type et niveau, puis mettre actif à true. Le montant n'est jamais affiché : seul le niveau l'est. Mettre actif à false pour masquer.",
   "niveaux": [
     {
+      "id": "salle",
+      "label": "Partenaire salle & logistique",
+      "groupe": "entreprise"
+    },
+    {
+      "id": "media",
+      "label": "Partenaire média",
+      "groupe": "entreprise"
+    },
+    {
+      "id": "marketing",
+      "label": "Partenaire marketing",
+      "groupe": "entreprise"
+    },
+    {
       "id": "platinum",
       "label": "Partenaire Platinum",
       "groupe": "entreprise"
@@ -47,16 +62,16 @@
       "nom": "Epitech Marseille",
       "url": "https://www.epitech.eu/",
       "logo": "images/partenaires/epitech.svg",
-      "description": "Partenaire principal : accueille nos événements dans ses locaux.",
-      "niveau": "platinum",
+      "description": "Accueille nos événements dans ses locaux et nous aide sur la logistique.",
+      "niveau": "salle",
       "actif": true
     },
     {
       "nom": "DevIT jobs",
       "url": "https://devitjobs.fr/",
-      "logo": "",
-      "description": "Plateforme d'emploi tech partenaire du GDG Marseille.",
-      "niveau": "bronze",
+      "logo": "images/partenaires/devit.jpg",
+      "description": "Plateforme d'emploi tech, partenaire média du GDG Marseille.",
+      "niveau": "media",
       "actif": true
     },
     {
@@ -65,6 +80,14 @@
       "logo": "",
       "description": "Photographe : photos de nos événements, soutien en nature.",
       "niveau": "nature",
+      "actif": true
+    },
+    {
+      "nom": "KWD Creative",
+      "url": "https://kwdcreative.fr/",
+      "logo": "images/partenaires/kwd-creative.jpg",
+      "description": "Partenaire marketing du GDG Marseille.",
+      "niveau": "marketing",
       "actif": true
     }
   ]
