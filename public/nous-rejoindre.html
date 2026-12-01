@@ -18,12 +18,14 @@
         <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home-v2.css" />
     <link rel="stylesheet" href="css/join-business.css" />
     
     <link rel="stylesheet" href="css/ui-kit.css" />
     <link rel="stylesheet" href="css/blocks.css" />
     <link rel="stylesheet" href="css/motion.css" />
     <link rel="stylesheet" href="css/refresh.css" />
+    <link rel="stylesheet" href="css/pages-v4.css" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 </head>
 <body class="join-page-body">
@@ -31,161 +33,89 @@
     <!-- ===== HEADER DINÁMICO ===== -->
     <div id="header-container"></div>
 
-    <main class="join-main-content">
+    <main class="hv join-main-content">
 
-        <!-- ===== HERO SECTION ===== -->
-        <section class="join-hero-section hero-photo" style="background-image: url('images/devfest-conference.jpg');">
-            <div class="container">
-                <div class="hero-tag-pill hero-photo__tag">Google Developer Group Marseille</div>
-                <h1 class="join-hero-title">
-                    Rejoignez l'aventure<br>
-                    <span class="text-blue-accent">tech marseillaise</span>
-                </h1>
-                <p class="join-hero-subtitle">
-                    Que vous soyez développeur, designer, étudiant ou passionné, il y a une place<br>
-                    pour vous dans notre communauté.
-                </p>
-                <div class="join-hero-actions hero-photo__actions">
-                    <a href="#engagement" class="btn-primary">Voir les opportunités <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
-                    <a href="#dernier-meetup" class="btn-light">Dernier Meetup</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== TROIS FAÇONS DE S'ENGAGER ===== -->
-        <section class="engagement-section" id="engagement">
-            <div class="container">
-                <div class="section-title-center">
-                    <h2>Trois façons de s'engager</h2>
-                    <p>Choisissez le parcours qui vous ressemble le plus pour contribuer à l'écosystème local.</p>
-                </div>
-
-                <div class="engagement-grid-3">
-                    <div class="engagement-card">
-                        <div class="icon-box-blue">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
-                        </div>
-                        <h3>Devenir membre</h3>
-                        <p>Rejoignez notre groupe Meetup pour ne jamais manquer un événement technique.</p>
-                        <a href="https://www.meetup.com/fr-fr/google-developer-group-marseille/" class="btn-card-full-blue" target="_blank" rel="noopener noreferrer">S'inscrire sur Meetup</a>
-                    </div>
-
-                    <div class="engagement-card">
-                        <div class="icon-box-red">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v1a7 7 0 0 1-14 0v-1"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
-                        </div>
-                        <h3>Prendre la parole</h3>
-                        <p>Partagez votre expertise. Nous vous aidons à préparer votre tout premier talk technique.</p>
-                        <a href="contact?motif=talk#formContact" class="btn-card-outline-red">Soumettre un Talk</a>
-                    </div>
-
-                    <div class="engagement-card">
-                        <div class="icon-box-green">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-                        </div>
-                        <h3>Devenir organisateur</h3>
-                        <p>Rejoignez la core team et aidez-nous à construire le futur de la tech dans le Sud.</p>
-                        <a href="contact?motif=soutien#formContact" class="btn-card-outline-green">Nous contacter</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== POURQUOI NOUS REJOINDRE ? (Distribución Exacta 2/3 y 1/3 cruzada) ===== -->
-        <section class="why-join-section">
-            <div class="container">
-                <div class="why-header">
-                    <h2>Pourquoi nous rejoindre ?</h2>
-                    <p>Bien plus qu'un simple groupe, une véritable famille technologique.</p>
-                </div>
-
-                <div class="why-layout-asym-exact">
-                    <!-- Fila 1, Col 1: Azul (2/3) -->
-                    <div class="why-card blue-card">
-                        <div class="why-card-icon">
-                            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 7v6m-8-1 5 3m6 0 5-3m-6 7 4 6m-8-6-4 6"/><circle cx="16" cy="4" r="3"/><circle cx="5" cy="11" r="3"/><circle cx="27" cy="11" r="3"/><circle cx="8" cy="28" r="3"/><circle cx="24" cy="28" r="3"/><circle cx="16" cy="17" r="4"/></svg>
-                        </div>
-                        <h3>Connectez-vous aux meilleurs</h3>
-                        <p>Rencontrez des développeurs, des designers et des passionnés de la tech marseillaise.</p>
-                        <div class="avatars-row">
-                            <div class="avatar-group">
-                                <img src="images/meryl-conference-sm.jpg" alt="Méryl Stretti, fondatrice du GDG Marseille" width="720" height="900">
-                                <img src="images/charlotte-portrait.jpg" alt="Charlotte Garcia, responsable communication" width="1536" height="2048">
-                                <img src="images/eric-portrait.png" alt="Eric Huang, conseil et support tech" width="332" height="410">
-                            </div>
-                            <span class="avatar-badge" aria-label="Et vous ?">Vous</span>
-                        </div>
-                    </div>
-
-                    <!-- Fila 1, Col 2: Amarilla (1/3) -->
-                    <div class="why-card yellow-card">
-                        <div class="why-card-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 3 0 3 0z"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-3 0-3z"></path></svg>
-                        </div>
-                        <h3>Compétences</h3>
-                        <p>Ateliers pratiques sur Android, Cloud, AI et bien plus encore.</p>
-                    </div>
-
-                    <!-- Fila 2, Col 1: Blanca (1/3) -->
-                    <div class="why-card white-card">
-                        <h3>Fun & social</h3>
-                        <p>Parce que la tech c'est aussi partager une bière ou un café après les talks.</p>
-                        <div class="mini-img-preview">
-                            <img src="images/devfest/df-14.jpg" alt="Public attentif pendant un talk du DevFest Marseille" width="733" height="1100">
-                        </div>
-                    </div>
-
-                    <!-- Fila 2, Col 2: Verde (2/3) -->
-                    <div class="why-card green-card">
-                        <div class="impact-content">
-                            <h3>Impact local</h3>
-                            <p>Contribuez au rayonnement de Marseille en tant que hub technologique européen majeur.</p>
-                        </div>
-                        <div class="impact-graphic-circle">
-                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== LA COMMUNAUTÉ EN ACTION ===== -->
-        <section class="community-action-section">
-            <div class="container">
-                <h2 class="section-title-center mb-large">La communauté en action</h2>
-                <div class="action-grid-3">
-                    <div class="action-photo-card"><img src="images/devfest/df-1.jpg" alt="Participants en atelier lors du DevFest Marseille 2026" loading="lazy" width="28989" height="50383"></div>
-                    <div class="action-photo-card"><img src="images/devfest/df-4.jpg" alt="Un participant concentré sur son ordinateur pendant un atelier du DevFest" loading="lazy" width="733" height="1100"></div>
-                    <div class="action-photo-card"><img src="images/devfest/df-13.jpg" alt="Un intervenant présente devant le public du DevFest à Epitech Marseille" loading="lazy" width="1100" height="733"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== VOUS ÊTES UNE ENTREPRISE ? ===== -->
-        <section class="business-partner-section">
-            <div class="container">
-                <div class="business-banner-box">
-                    <div class="business-text-side">
-                        <div class="icon-box-light-blue">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21V3h9v18M12 8h9v13H3M6 7h3M6 11h3M6 15h3M6 19h3M15 12h3M15 16h3"/></svg>
-                        </div>
-                        <h3>Vous êtes une entreprise ?</h3>
-                        <p>Soutenez l'innovation locale, renforcez votre marque employeur et connectez-vous aux meilleurs talents tech de la région marseillaise.</p>
-                        <a href="devenir-partenaire" class="btn-pill-blue">Devenir partenaire</a>
-                    </div>
-                    <div class="business-img-side">
-                        <img src="images/devfest/df-12.jpg" alt="Public réuni lors du DevFest Marseille à Epitech Marseille" loading="lazy" width="1100" height="733">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== PRÊT À NOUS RENCONTRER ? ===== -->
-        <section class="blk" id="faq">
-            <div class="blk-wrap blk-faqgrid">
+        <section class="hv-hero">
+            <span class="hv-shape hv-shape--r" aria-hidden="true"></span>
+            <span class="hv-shape hv-shape--g" aria-hidden="true"></span>
+            <span class="hv-shape hv-shape--y" aria-hidden="true"></span>
+            <div class="hv-wrap">
                 <div>
-                    <h2>Questions fréquentes</h2>
-                    <p class="blk-sub">Une autre question ? <a href="contact" style="color:#1967d2;font-weight:700">Écris-nous</a>, on te répond.</p>
+                    <span class="hv-pill"><i></i> Google Developer Group Marseille</span>
+                    <h1>Rejoignez l'aventure <em>tech marseillaise</em></h1>
+                    <p class="hv-lead">Que vous soyez développeur, designer, étudiant ou passionné, il y a une place pour vous dans notre communauté.</p>
+                    <div class="hv-cta">
+                        <a class="btn-primary" href="#engagement">Voir les opportunités</a>
+                        <a class="link-soft" href="#dernier-meetup">Prochain meetup →</a>
+                    </div>
+                </div>
+                <div class="hv-photo">
+                    <div class="hv-photocard"><img src="images/devfest/df-1.jpg" fetchpriority="high" decoding="async" alt="Participants en atelier lors du DevFest Marseille 2026" width="733" height="1100"></div>
+                    <div class="hv-brace" aria-hidden="true">{ }</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hv-s engagement-section" id="engagement">
+            <div class="hv-wrap">
+                <div class="pg-sec-head">
+                    <h2 class="hv-t">Trois façons de s'engager</h2>
+                    <p class="hv-sub">Choisissez le parcours qui vous ressemble le plus pour contribuer à l'écosystème local.</p>
+                </div>
+                <div class="pg-tiles pg-tiles--3">
+                    <div class="pg-tile pg-tile--b pg-pack"><h3>Devenir membre</h3><p>Rejoignez notre groupe Meetup pour ne jamais manquer un événement technique.</p><a class="btn-primary pg-btn" href="https://www.meetup.com/fr-fr/google-developer-group-marseille/" target="_blank" rel="noopener noreferrer">S'inscrire sur Meetup</a></div>
+                    <div class="pg-tile pg-tile--r pg-pack"><h3>Prendre la parole</h3><p>Partagez votre expertise. Nous vous aidons à préparer votre tout premier talk technique.</p><a class="btn-secondary pg-btn" href="contact?motif=talk#formContact">Proposer un talk</a></div>
+                    <div class="pg-tile pg-tile--g pg-pack"><h3>Devenir organisateur</h3><p>Rejoignez la core team et aidez-nous à construire le futur de la tech dans le Sud.</p><a class="btn-secondary pg-btn" href="contact?motif=soutien#formContact">Nous contacter</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hv-s hv-s--soft why-join-section">
+            <div class="hv-wrap">
+                <div class="pg-sec-head">
+                    <h2 class="hv-t">Pourquoi nous rejoindre ?</h2>
+                    <p class="hv-sub">Bien plus qu'un simple groupe, une véritable famille technologique.</p>
+                </div>
+                <div class="pg-tiles pg-tiles--2">
+                    <div class="pg-tile pg-tile--b"><h3>Connectez-vous aux meilleurs</h3><p>Rencontrez des développeurs, des designers et des passionnés de la tech marseillaise.</p></div>
+                    <div class="pg-tile pg-tile--y"><h3>Compétences</h3><p>Ateliers pratiques sur Android, Cloud, IA et bien plus encore.</p></div>
+                    <div class="pg-tile pg-tile--r"><h3>Fun &amp; social</h3><p>Parce que la tech, c'est aussi partager une bière ou un café après les talks.</p></div>
+                    <div class="pg-tile pg-tile--g"><h3>Impact local</h3><p>Contribuez au rayonnement de Marseille en tant que hub technologique européen majeur.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hv-s community-action-section">
+            <div class="hv-wrap">
+                <div class="pg-sec-head">
+                    <h2 class="hv-t">La communauté en action</h2>
+                </div>
+                <div class="pg-photos">
+                    <figure><img src="images/devfest/df-4.jpg" alt="Un participant concentré sur son ordinateur pendant un atelier du DevFest" loading="lazy" width="733" height="1100"></figure>
+                    <figure><img src="images/devfest/df-13.jpg" alt="Un intervenant présente devant le public du DevFest à Epitech Marseille" loading="lazy" width="1100" height="733"></figure>
+                    <figure><img src="images/devfest/df-18.jpg" alt="Public attentif pendant un talk du DevFest Marseille" loading="lazy" width="733" height="1100"></figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="hv-s hv-s--soft business-partner-section">
+            <div class="hv-wrap">
+                <div class="pg-panel">
+                    <div>
+                        <h2>Vous êtes une entreprise ?</h2>
+                        <p>Soutenez l'innovation locale, renforcez votre marque employeur et connectez-vous aux meilleurs talents tech de la région marseillaise.</p>
+                        <div class="pg-actions"><a class="btn-primary" href="devenir-partenaire">Devenir partenaire</a></div>
+                    </div>
+                    <figure><img src="images/devfest/df-12.jpg" alt="Public réuni lors du DevFest Marseille à Epitech Marseille" loading="lazy" width="1100" height="733"></figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="hv-s" id="faq">
+            <div class="hv-wrap pg-faq">
+                <div>
+                    <h2 class="hv-t">Questions fréquentes</h2>
+                    <p class="hv-sub">Une autre question ? <a href="contact" style="color:#1967d2;font-weight:600">Écris-nous</a>, on te répond.</p>
                 </div>
                 <div class="blk-acc">
                     <details open><summary>C'est gratuit ?</summary><p>Oui, nos événements sont gratuits. Les places peuvent être limitées : il faut s'inscrire.</p></details>
@@ -197,16 +127,18 @@
             </div>
         </section>
 
-        <section class="dark-cta-section" id="dernier-meetup">
-            <div class="container">
-                <div class="dark-cta-box">
-                    <h2>Prêt à nous rencontrer ?</h2>
-                    <p>Notre prochain meetup est déjà en préparation. Ne manquez pas l'occasion de faire partie de l'aventure.</p>
-                    <a href="evenements" class="btn-pill-blue mb-spacer">Découvrir le prochain meetup</a>
-                    <div class="social-links-row">
-                        <a href="https://www.linkedin.com/company/gdgmarseille?originalSubdomain=fr">LinkedIn</a>
-                        <a href="https://www.instagram.com/gdg_marseille/">Instagram</a>
-                        <a href="https://www.meetup.com/fr-fr/google-developer-group-marseille/">Meetup</a>
+        <section class="hv-end-wrap" id="dernier-meetup">
+            <div class="hv-wrap">
+                <div class="hv-end">
+                    <div>
+                        <h2>Prêt·e à nous rencontrer ?</h2>
+                        <p>Notre prochain meetup est déjà en préparation. Retrouvez le calendrier et inscrivez-vous.</p>
+                    </div>
+                    <div class="hv-end__actions">
+                        <a class="btn-primary" href="evenements">Découvrir le prochain meetup</a>
+                        <a class="link-soft" href="https://www.linkedin.com/company/gdgmarseille?originalSubdomain=fr">LinkedIn</a>
+                        <a class="link-soft" href="https://www.instagram.com/gdg_marseille/">Instagram</a>
+                        <a class="link-soft" href="https://www.meetup.com/fr-fr/google-developer-group-marseille/">Meetup</a>
                     </div>
                 </div>
             </div>
