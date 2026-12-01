@@ -203,3 +203,53 @@
 .hv .pricing-section, .hv .pricing-section .pg-tile, .hv .partner-campus-section { text-align: left; }
 .hv .pricing-section h2, .hv .pricing-section .hv-sub { text-align: left; margin-inline: 0; }
 .hv .pricing-section .pg-list { margin-top: 12px; }
+
+
+/* Niveaux : détail du coût mensuel et lien discret */
+.pg-per { display: block; margin: -2px 0 10px; font-size: 14px; color: #475569; }
+.pg-inline { color: var(--hv-bd); font-weight: 600; white-space: nowrap; }
+
+/* ---------- À propos v5 : mise en page ouverte, moins d'encadrés ---------- */
+.ab4 .ab4-s { padding: 76px 0; }
+.ab4-k { display: inline-block; margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--hv-bd); }
+.ab4-h { font-size: clamp(26px, 4vw, 40px); line-height: 1.12; letter-spacing: -.02em; font-weight: 700; margin: 0 0 22px; max-width: 760px; color: var(--hv-ink); }
+.ab4-lead { font-size: clamp(30px, 5.2vw, 56px); line-height: 1.08; letter-spacing: -.03em; font-weight: 700; margin: 0 0 14px; max-width: 980px; color: var(--hv-ink); }
+.ab4-lead em { font-style: normal; background: linear-gradient(90deg, var(--hv-b), var(--hv-r) 40%, var(--hv-y) 70%, var(--hv-g)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ab4-sublead { font-size: clamp(18px, 2.2vw, 22px); color: var(--hv-mut); margin: 0 0 44px; max-width: 760px; }
+.ab4-two { display: grid; gap: 34px; }
+.ab4-col { border-top: 4px solid var(--hv-b); padding-top: 18px; }
+.ab4-col--y { border-color: var(--hv-y); }
+.ab4-col h2 { font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #475569; margin: 0 0 10px; }
+.ab4-col p { font-size: clamp(18px, 2vw, 21px); line-height: 1.5; color: var(--hv-ink); margin: 0; font-weight: 500; }
+@media (min-width: 900px) { .ab4-two { grid-template-columns: 1fr 1fr; gap: 56px; } }
+.ab4-story { display: grid; gap: 34px; align-items: center; }
+.ab4-story figure { margin: 0; border-radius: 36px; overflow: hidden; rotate: -2deg; box-shadow: 0 22px 48px #0f172a30; border: 6px solid #fff; max-width: 420px; }
+.ab4-story figure img { width: 100%; display: block; }
+.ab4-story p { font-size: 18px; color: var(--hv-mut); margin: 0 0 14px; max-width: 640px; }
+.ab4-quote { margin: 26px 0 0; padding: 0 0 0 20px; border: 0; border-left: 4px solid var(--hv-y); background: none; font-size: clamp(19px, 2.2vw, 24px); line-height: 1.35; font-weight: 600; letter-spacing: -.01em; color: var(--hv-ink); max-width: 640px; }
+.ab4-quote cite { display: block; margin-top: 10px; font-size: 15px; font-style: normal; font-weight: 600; color: var(--hv-bd); }
+@media (min-width: 900px) { .ab4-story { grid-template-columns: .8fr 1.2fr; gap: 64px; } }
+.ab4-steps { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 28px; }
+.ab4-step { border-top: 4px solid var(--hv-b); padding-top: 16px; }
+.ab4-step--y { border-color: var(--hv-y); } .ab4-step--g { border-color: var(--hv-g); }
+.ab4-step span { display: block; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #475569; margin-bottom: 8px; }
+.ab4-step p { margin: 0; font-size: 19px; line-height: 1.45; font-weight: 500; color: var(--hv-ink); }
+@media (min-width: 900px) { .ab4-steps { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+.ab4-values { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 22px 40px; }
+.ab4-v { display: flex; gap: 16px; align-items: flex-start; padding-bottom: 20px; border-bottom: 1px solid #e3ecfb; }
+.ab4-n { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; font-weight: 700; color: #fff; background: var(--hv-bd); }
+.ab4-v--r .ab4-n { background: #c5221f; } .ab4-v--y .ab4-n { background: #b45309; } .ab4-v--g .ab4-n { background: #137333; }
+.ab4-v h3 { font-size: 19px; font-weight: 600; margin: 0 0 4px; } .ab4-v p { margin: 0; color: var(--hv-mut); font-size: 16px; }
+@media (min-width: 800px) { .ab4-values { grid-template-columns: repeat(2, 1fr); } }
+.ab4-indep { max-width: 900px; }
+.ab4-indep h2 { font-size: clamp(30px, 5vw, 52px); line-height: 1.08; letter-spacing: -.03em; font-weight: 700; margin: 0 0 20px; }
+.ab4-indep h2 em { font-style: normal; background: linear-gradient(90deg, var(--hv-b), var(--hv-r) 45%, var(--hv-y)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ab4-indep p { font-size: clamp(18px, 2vw, 21px); line-height: 1.55; color: var(--hv-mut); margin: 0; }
+.ab4 .apropos-team-card { background: none !important; border: 0 !important; padding: 8px; }
+.ab4 .team-avatar-img { width: 110px; height: 110px; box-shadow: 0 10px 26px #0f172a22; }
+.ab4-join { padding: 24px 0 96px; }
+.ab4-join .hv-final { padding: 72px 28px; }
+.ab4-join .hv-final h2 { font-size: clamp(34px, 6vw, 60px); }
+.ab4-join .hv-final p { font-size: 20px; max-width: 640px; }
+.ab4-join .hv-cta > a { flex: 0 0 auto; min-height: 48px; padding-inline: 30px; font-size: 16px; }
+.ab4 .apropos-team-section, .ab4 .ab4-k, .ab4 .ab4-h { text-align: left; }

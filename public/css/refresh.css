@@ -227,3 +227,15 @@
 .ft .footer__credit { gap: .35em; }
 .hv .pw-why h2, .hv .pw-levels h2, .hv .pw-join h2, .hv .pw-why-lead, .hv .pw-join-lead, .hv .apropos-team-section h2, .hv .apropos-team-section p { text-align: left; margin-inline: 0; }
 .hv .apropos-team-section h2 { font-size: clamp(26px, 4.2vw, 38px); }
+
+
+/* v5 : cartes d'événements plus lisibles, cadrage Talks & experts */
+.hv-w--r img { object-position: center 40%; }
+.hv .event-card--featured::before { background: linear-gradient(180deg, rgba(15,23,42,.4) 0%, rgba(15,23,42,.9) 62%, rgba(15,23,42,.96) 100%); }
+.hv .event-card__content h3 { font-weight: 700; text-shadow: 0 1px 12px rgba(0,0,0,.35); }
+.hv .event-card__content p { color: #fff; opacity: .95; font-size: 16.5px; line-height: 1.55; text-shadow: 0 1px 10px rgba(0,0,0,.4); }
+.hv .event-tag { box-shadow: 0 2px 10px rgba(0,0,0,.2); }
+.hv .event-date-small { text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+.hv .featured-overlay { background: linear-gradient(180deg, rgba(15,23,42,.4) 0%, rgba(15,23,42,.9) 62%, rgba(15,23,42,.96) 100%); }
+.hv .featured-desc { color: #fff; opacity: .95; font-size: 16.5px; text-shadow: 0 1px 10px rgba(0,0,0,.4); }
+.hv .featured-title { text-shadow: 0 1px 12px rgba(0,0,0,.35); }
