@@ -253,3 +253,34 @@
 .ab4-join .hv-final p { font-size: 20px; max-width: 640px; }
 .ab4-join .hv-cta > a { flex: 0 0 auto; min-height: 48px; padding-inline: 30px; font-size: 16px; }
 .ab4 .apropos-team-section, .ab4 .ab4-k, .ab4 .ab4-h { text-align: left; }
+
+/* Logos de partenaires sur fond sombre : coins arrondis */
+.logo-devit, .hv-logos img.logo-devit { height: 34px; width: auto; border-radius: 6px; }
+.hv .pw-logo[src*="devit"], .hv .pw-logo[src*="kwd"] { border-radius: 10px; }
+
+.pg-progress__note { margin-top: 12px !important; padding-top: 12px; border-top: 1px solid #e3ecfb; }
+.pg-progress__note a { color: var(--gdg-blue); font-weight: 600; }
+.pg-progress__note b { display: inline; font-size: inherit; font-weight: 700; letter-spacing: 0; color: var(--hv-ink); }
+@media (max-width: 768px) { .header .logo img { height: 52px; } }
+
+
+/* Équipe : tout centré */
+.ab4 .apropos-team-section, .ab4 .apropos-team-section .ab4-k, .ab4 .apropos-team-section .ab4-h { text-align: center; margin-inline: auto; }
+.ab4 .apropos-team-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 40px; }
+.ab4 .apropos-team-card { width: 230px; text-align: center; }
+.ab4 .team-avatar-img { margin-inline: auto; }
+.ab4 .team-profile-links { display: flex; justify-content: center; gap: 14px; }
+.ab4-also { margin-top: 54px; text-align: center; }
+.ab4-also__k { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--hv-bd); }
+.ab4-also__t { margin: 0 auto 18px; max-width: 560px; color: var(--hv-mut); font-size: 17px; }
+.ab4-also__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.ab4-also__list li { background: #fff; border: 1.5px solid #dbe5f6; border-radius: 999px; padding: 8px 20px; font-weight: 600; color: var(--hv-ink); }
+.ab4-also__list a { color: inherit; text-decoration: none; }
+.ab4-also__list a:hover { color: var(--gdg-blue); }
+
+/* Équipe : centrage forcé (anciennes règles de la page À propos) */
+.ab4 #apropos-team-grid { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 28px 40px; grid-template-columns: none; }
+.ab4 #apropos-team-grid .apropos-team-card { width: 230px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.ab4 #apropos-team-grid .team-card-role { text-align: center; }
+.ab4 .apropos-team-section .ab4-k, .ab4 .apropos-team-section .ab4-h, .ab4 .apropos-team-section p, .ab4 .apropos-team-section h2 { text-align: center; margin-inline: auto; }
+.ab4 .apropos-team-section .ab4-also__t { margin: 0 auto 18px; }

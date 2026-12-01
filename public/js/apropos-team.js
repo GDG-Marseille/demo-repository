@@ -19,13 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
             links: [{ label: "LinkedIn", url: "https://www.linkedin.com/in/eric-huang-lin/" }, { label: "Site web", url: "https://ams-cg.com/" }]
         },
         {
-            name: "Mathias Rodriguez",
-            role: "Responsable Cybersécurité",
-            roleClass: "yellow-text",
-            img: "images/mathias-portrait-sm.jpg",
-            links: [{ label: "LinkedIn", url: "https://www.linkedin.com/in/mathias-rodrigues-1084182b5/" }]
-        },
-        {
             name: "Charlotte Garcia",
             role: "Responsable Communication",
             roleClass: "blue-text",
