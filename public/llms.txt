@@ -1,31 +1,30 @@
 # GDG Marseille
 
-> GDG Marseille (Google Developer Group Marseille) est une communauté tech indépendante de développeurs, designers et curieux passionnés par les technologies Google, basée à Marseille. C'est une association à but non lucratif (SIREN 103 493 177). Les Google Developer Groups sont des entités indépendantes de Google.
+> GDG Marseille (Google Developer Group Marseille) est une association à but non lucratif de bénévoles (SIREN 103 493 177) qui organise à Marseille des meetups, ateliers, hackathons et conférences tech gratuits pour les développeurs, les étudiants et les curieux, du débutant à l'expert. Les Google Developer Groups sont des communautés indépendantes de Google. Sujets : IA, Cloud, Android, Web, Flutter.
 
-## Ce que fait le GDG Marseille
-- Organise des meetups, workshops, hackathons et talks techniques à Marseille (IA, Cloud, Android, Web, Flutter).
-- Accueille les débutants comme les experts. L'adresse exacte de chaque événement est communiquée à l'inscription.
+Le calendrier des événements est mis à jour automatiquement depuis Meetup : la page Événements est toujours la source la plus à jour. Les événements sont gratuits, avec inscription ; l'adresse exacte est communiquée à l'inscription. Le premier DevFest Marseille a eu lieu le 12 novembre 2026 à Epitech Marseille.
 
-## Prochain événement
-- GDG Marseille x Epitech Summit : IA & Android, le 2 février 2027, à Epitech Marseille. Au programme : un workshop IA avec Tamas Piros et un talk sur la voix sur Android avec Elaine Dias Batista. Inscription : https://www.meetup.com/google-developer-group-marseille/events/315789695/
-- Événement passé : DevFest Marseille 2026 (12 novembre 2026).
+## Événements et communauté
 
-## Pages principales
-- Accueil : https://www.gdgmarseille.fr/
-- Événements : https://www.gdgmarseille.fr/evenements
-- À propos et équipe : https://www.gdgmarseille.fr/a-propos
-- Rejoindre la communauté : https://www.gdgmarseille.fr/nous-rejoindre
-- Devenir partenaire (entreprises, écoles) : https://www.gdgmarseille.fr/devenir-partenaire
-- Soutenir par un don et besoins de la communauté : https://www.gdgmarseille.fr/nous-soutenir
-- Partenaires et mécènes : https://www.gdgmarseille.fr/partenaires
-- Contact : https://www.gdgmarseille.fr/contact
+- [Événements](https://www.gdgmarseille.fr/evenements): prochains rendez-vous, événements passés et agenda de l'année
+- [Rejoindre la communauté](https://www.gdgmarseille.fr/nous-rejoindre): devenir membre, proposer un talk, aider à organiser, questions fréquentes
+- [À propos](https://www.gdgmarseille.fr/a-propos): mission, vision, valeurs, histoire et équipe organisatrice
 
-## Rejoindre et suivre
-- Communauté GDG : https://gdg.community.dev/gdg-marseille/
-- Meetup : https://www.meetup.com/fr-fr/google-developer-group-marseille/
-- LinkedIn : https://www.linkedin.com/company/gdgmarseille
-- Instagram : https://www.instagram.com/gdg_marseille/
+## Soutenir le GDG Marseille
+
+- [Devenir partenaire](https://www.gdgmarseille.fr/devenir-partenaire): niveaux de partenariat pour les entreprises et les écoles
+- [Partenaires et mécènes](https://www.gdgmarseille.fr/partenaires): les organisations qui soutiennent la communauté
+- [Soutenir et besoins](https://www.gdgmarseille.fr/nous-soutenir): dons, packs et besoins de la communauté (salle, intervenants, logistique)
+
+## Suivre le GDG Marseille
+
+- [Meetup](https://www.meetup.com/fr-fr/google-developer-group-marseille/): inscription aux événements
+- [Page GDG Community](https://gdg.community.dev/gdg-marseille/): la page officielle du chapitre
+- [LinkedIn](https://www.linkedin.com/company/gdgmarseille): actualités et annonces
+- [Instagram](https://www.instagram.com/gdg_marseille/): coulisses et contenus de la communauté
 
 ## Contact
+
+- [Formulaire de contact](https://www.gdgmarseille.fr/contact): informations, proposition de talk, bénévolat, partenariat
 - Général : contact@gdgmarseille.fr
 - Partenariats : partenariat@gdgmarseille.fr
