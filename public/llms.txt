@@ -8,6 +8,7 @@ Le calendrier des événements est mis à jour automatiquement depuis Meetup : l
 
 - [Événements](https://www.gdgmarseille.fr/evenements): prochains rendez-vous, événements passés et agenda de l'année
 - [Rejoindre la communauté](https://www.gdgmarseille.fr/nous-rejoindre): devenir membre, proposer un talk, aider à organiser, questions fréquentes
+- [FAQ](https://www.gdgmarseille.fr/faq): réponses aux questions fréquentes (gratuité, lieux, participer, talk, bénévolat, soutien)
 - [À propos](https://www.gdgmarseille.fr/a-propos): mission, vision, valeurs, histoire et équipe organisatrice
 
 ## Soutenir le GDG Marseille
