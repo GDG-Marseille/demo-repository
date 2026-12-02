@@ -284,3 +284,18 @@
 .ab4 #apropos-team-grid .team-card-role { text-align: center; }
 .ab4 .apropos-team-section .ab4-k, .ab4 .apropos-team-section .ab4-h, .ab4 .apropos-team-section p, .ab4 .apropos-team-section h2 { text-align: center; margin-inline: auto; }
 .ab4 .apropos-team-section .ab4-also__t { margin: 0 auto 18px; }
+
+/* FAQ */
+.faq-main .faq-group { margin-bottom: 44px; }
+.faq-group__t { font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -.02em; margin: 0 0 16px; color: var(--hv-ink); }
+.faq-acc { display: grid; gap: 12px; max-width: 860px; }
+.faq-acc details { background: #fff; border: 1.5px solid #e3ecfb; border-radius: 24px; padding: 4px 24px; transition: background .2s, border-color .2s; }
+.faq-acc details[open] { background: #f6f9ff; border-color: #cfe0fb; }
+.faq-acc summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; font-weight: 600; font-size: 18px; color: var(--hv-ink); }
+.faq-acc summary::-webkit-details-marker { display: none; }
+.faq-acc summary::after { content: "+"; flex: none; width: 34px; height: 34px; border-radius: 50%; background: #e8f0fe; color: var(--hv-bd); display: grid; place-items: center; font-size: 22px; font-weight: 500; line-height: 1; }
+.faq-acc details[open] summary::after { content: "–"; background: var(--hv-bd); color: #fff; }
+.faq-a { padding: 0 0 20px; color: var(--hv-mut); font-size: 16.5px; line-height: 1.65; }
+.faq-a p { margin: 0 0 12px; } .faq-a p:last-child { margin-bottom: 0; }
+.faq-a ol, .faq-a ul { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+.faq-a a { color: var(--hv-bd); font-weight: 600; }
